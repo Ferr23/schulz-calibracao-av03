@@ -1,0 +1,24 @@
+name: Compilar MVP Schulz no Windows
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '07_gerador_certificado.py'
+      - '03_banco.sql'
+      - 'requirements.txt'
+      - '.github/workflows/windows-build.yml'
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s testes -v
+      - run: python -m PyInstaller --noconfirm --clean --onefile --windowed --name Schulz_Calibracao --add-data "03_banco.sql;." --add-data "DejaVuSans.ttf;." 07_gerador_certificado.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Schulz_Calibracao_Windows
+          path: dist/Schulz_Calibracao.exe

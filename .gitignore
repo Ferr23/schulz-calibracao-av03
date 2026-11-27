@@ -17,3 +17,16 @@ __pycache__/
 .venv/
 teste_professor/
 Relatorio_AV03_Schulz.html
+
+
+# AV04 - Arquivos gerados e dados privados
+resultados/
+originais/
+build/
+dist/
+*.spec
+*.exe
+
+# Backups e arquivos temporarios
+*.db-journal
+*.save
