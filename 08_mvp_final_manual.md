@@ -58,7 +58,7 @@ No Windows, os dados são gravados na pasta `%LOCALAPPDATA%\Schulz_Calibracao`. 
 
 **GitHub Actions:** envie os arquivos de código e `.github/workflows/windows-build.yml` na raiz do repositório, abra Actions e execute manualmente o workflow. Baixe o artefato gerado e teste em computador Windows.
 
-O build pode produzir o arquivo EXE, mas a execução da interface, abertura de planilha e geração de PDF **ainda precisam ser homologadas em Windows**.
+Em 28/11/2026, o executavel foi compilado e executado com sucesso no Windows do GitHub Actions, gerando PDFs para os cenarios APROVADO e REPROVADO. A operacao manual da interface grafica e a importacao de planilhas pelo EXE ainda precisam de homologacao em Windows.
 
 ## 6. Plano de testes e evidências
 
@@ -75,7 +75,9 @@ O build pode produzir o arquivo EXE, mas a execução da interface, abertura de 
 | T09 | PDF por equipamento | JOIN com técnico e status geral |
 | T10 | Executável em Windows | GUI, importação e PDF sem Python instalado |
 
-**Resultados realizados nesta preparação:** testes unitários dos campos/valores foram executados; a planilha `Registro MMC` importou **28 medições** e sinalizou **3 divergências** entre `Deviation` e a diferença calculada. O resultado geral demonstrativo foi **REPROVADO**, com PDF de duas páginas. O T10 precisa de teste em Windows; T01–T03 devem ser executados como casos independentes para evidência formal.
+**Resultados realizados:** os testes unitarios foram aprovados; a planilha Registro MMC importou 28 medicoes e sinalizou 3 divergencias. O relatorio demonstrativo foi REPROVADO. Um equipamento ficticio adicional gerou resultado APROVADO. Em 28/11/2026, o GitHub Actions executou o EXE em Windows e confirmou a geracao dos dois PDFs. O teste manual da interface Windows permanece pendente.
+
+**Evidencia do teste Windows (28/11/2026):** https://github.com/Ferr23/schulz-calibracao-av03/actions/runs/46166704352
 
 ## 7. Conclusões
 
