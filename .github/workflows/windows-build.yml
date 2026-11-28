@@ -7,6 +7,7 @@ on:
       - '03_banco.sql'
       - 'requirements.txt'
       - '.github/workflows/windows-build.yml'
+      - 'testes/test_executavel_windows.py'
 jobs:
   build:
     runs-on: windows-latest

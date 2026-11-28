@@ -102,7 +102,7 @@ def testar_executavel():
         )
 
     # A pasta temporaria evita alterar dados reais.
-    with tempfile.TemporaryDirectory() as diretorio:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as diretorio:
 
         pasta = Path(diretorio)
         preparar_dados(pasta)
