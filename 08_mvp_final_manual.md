@@ -52,6 +52,24 @@ Os relacionamentos técnicos da AV02 foram mantidos por chaves estrangeiras. Dad
 
 No Windows, os dados são gravados na pasta `%LOCALAPPDATA%\Schulz_Calibracao`. No Ubuntu, ficam na pasta do projeto. **Não compartilhe bancos ou planilhas reais em repositórios públicos.**
 
+### 4.1 Evidencias visuais de utilizacao
+
+**Figura 1 — Tela inicial do sistema.**
+
+![Tela inicial do MVP Schulz](evidencias/01_tela_inicial.png)
+
+**Figura 2 — Selecao da planilha de entrada.**
+
+![Selecao do arquivo Excel MMC](evidencias/02_selecao_planilha.png)
+
+**Figura 3 — Resultado REPROVADO.**
+
+![Resultado de calibracao reprovado](evidencias/03_resultado_reprovado.png)
+
+**Figura 4 — Resultado APROVADO.**
+
+![Resultado de calibracao aprovado](evidencias/04_resultado_aprovado.png)
+
 ## 5. Guia de build
 
 **Windows local:** instale Python, abra a pasta AV04 e execute `build_windows.bat`. O PyInstaller cria `dist\Schulz_Calibracao.exe`.
